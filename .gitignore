@@ -1,0 +1,23 @@
+# Виртуальное окружение
+venv/
+
+# Датасеты и данные (чтобы не засорять репозиторий тяжелыми файлами)
+*.csv
+*.xlsx
+*.zip
+
+# Файлы Jupyter Notebook
+.ipynb_checkpoints/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Файлы настроек IDE (VS Code, PyCharm и т.д.)
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
